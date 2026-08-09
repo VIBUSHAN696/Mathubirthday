@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Her Special Day ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars"></div>
+
+  <main>
+  <center>
+  
+   <section class="page active" id="page-0">
+    <div class="eyebrow">A little something for</div>
+    <h1>For My Dear Best Friend <span id="name-slot">Mathu</span>...</h1>
+    <div class="envelope" id="envelope" onclick="openEnvelope()">
+      <div class="envelope-body"></div>
+      <div class="envelope-flap"></div>
+      <div class="seal">✦</div>
+    </div>
+    <div class="tap-hint">tap the envelope</div>
+  </section>
+  </center>
+    <!-- SCREEN 1: Countdown -->
+    <section class="screen active" id="countdownScreen">
+      <p class="top-label">✦ A SPECIAL DAY IS COMING ✦</p>
+      <h1>Her Special Day</h1>
+      <p class="coming">is Coming</p>
+
+      <div class="timer">
+        <div class="time-box"><b id="days">00</b><small>DAY</small></div>
+        <span>:</span>
+        <div class="time-box"><b id="hours">00</b><small>HOUR</small></div>
+        <span>:</span>
+        <div class="time-box"><b id="minutes">00</b><small>MIN</small></div>
+        <span>:</span>
+        <div class="time-box"><b id="seconds">00</b><small>SEC</small></div>
+      </div>
+
+      <p class="tiny">✦ wait until it's time... ✦</p>
+      <button class="button" id="testButton">SKIP COUNTDOWN ✦</button>
+    </section>
+
+    <!-- SCREEN 2: Gift -->
+    <section class="screen" id="giftScreen">
+      <p class="top-label">✦ A LITTLE SURPRISE FOR YOU ✦</p>
+
+      <button class="gift" id="giftButton" aria-label="Open gift">
+        <span class="bow bow-left"></span>
+        <span class="bow bow-right"></span>
+        <span class="lid"></span>
+        <span class="box"></span>
+        <span class="ribbon"></span>
+      </button>
+
+      <p class="tiny">click the gift to open it ✨</p>
+    </section>
+
+    <!-- SCREEN 3: Birthday message -->
+    <section class="screen" id="birthdayScreen">
+      <h2>Happy Birthday</h2>
+
+      <article class="letter">
+        <h3>HAPPY BIRTDAY MATHUU ❤️</h3>
+        <p>**Happy Birthday, My Best Friend!**
+
+Dear Best Friend,
+
+Happy Birthday to the most amazing friend anyone could ask for! 🎉🎂
+
+On your special day, I just want to say thank you for always being there for me. Your friendship has brought so much happiness, laughter, and unforgettable memories into my life. I truly appreciate your kindness, support, and the way you always encourage me to be my best.
+
+I hope this birthday brings you endless joy, good health, success, and all the happiness you deserve. May every dream you have come true, and may this new year of your life be filled with exciting opportunities and beautiful moments.
+
+No matter where life takes us, I hope our friendship stays strong forever. Thank you for being such a wonderful friend. I am lucky to have someone like you in my life.
+
+Once again, Happy Birthday! Enjoy your special day to the fullest, and may God bless you with a long, healthy, and successful life.
+
+With love and best wishes,
+
+<br>
+Wishes by Vibushan
+
+**Your Best Friend **
+ ❤️</p>
+        <div class="signature">I love you, today, tomorrow, and always. ❤️</div>
+      </article>
+
+      <button class="button next" data-target="memoriesScreen">OPEN MEMORIES ✦</button>
+    </section>
+
+    <!-- SCREEN 4: Memories -->
+    <section class="screen" id="memoriesScreen">
+      <h2>Our Memories</h2>
+      <p class="coming">little moments, big memories ✦</p>
+
+      <div class="gallery">
+        <img src="photo9.jpeg" alt="Memory 1">
+       <img src="photo2.jpeg" alt="Memory 2">
+	   <img src="photo3.jpeg" alt="Memory 3">
+	   <img src="photo4.jpeg" alt="Memory 4">
+	   <img src="photo5.jpeg" alt="Memory 5">
+	   
+	   <img src="photo7.jpeg" alt="Memory 7">
+	   <img src="mathu1.jpeg" alt="Memory 8">
+	   <img src="photo8.jpeg" alt="Memory 9">
+	  
+	   
+      </div>
+
+      <button class="button next" data-target="videoScreen">WATCH VIDEO ✦</button>
+    </section>
+
+    <!-- SCREEN 5: Video -->
+    <section class="screen" id="videoScreen">
+      <h2>A Moment For You</h2>
+      <p class="coming">✦ a special video message ✦</p>
+
+      <div class="video-card">
+        <video controls playsinline preload="metadata">
+          <source src="video1.mp4" type="video/mp4">
+          Your browser does not support video.
+        </video>
+      </div>
+
+      <button class="button next" data-target="finalScreen">BIRTHDAY WISHES ✦</button>
+    </section>
+
+    <!-- SCREEN 6: Final -->
+    <section class="screen final" id="finalScreen">
+      <div class="floating-photos">
+        <img src="photo11.jpeg" >
+		<img src="photo10.jpeg" >
+		<img src="photo15.jpeg" >
+		<img src="photo12.jpeg" >
+		
+		
+      </div>
+
+      <h1>Happy<br>Birthday My dear Friend </h1>
+      <p class="coming">Your Special Day ❤️</p>
+      <p class="final-text">May your days always be filled with love, happiness and beautiful memories.</p>
+
+      <button class="button" id="restartButton">START AGAIN ✦</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
